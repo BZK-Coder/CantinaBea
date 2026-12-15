@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cantina da Bea — 5 modelos de site</title>
+<meta name="description" content="Cinco modelos de site para a Cantina da Bea (Foz do Iguaçu - PR): comida saudável, vegetariana e vegana. Escolha o visual.">
+<style>
+  :root{
+    --laranja:#E07B1F; --verde:#2F5130; --creme:#F6E8D0; --rosa:#D94A7B;
+    --tinta:#2a2320; --suave:#6b5f57;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.5}
+  header{background:linear-gradient(135deg,var(--verde),#24401f);color:var(--creme);padding:64px 24px 72px;text-align:center}
+  header .logo{font-size:15px;letter-spacing:.3em;text-transform:uppercase;opacity:.75;margin-bottom:14px}
+  header h1{font-size:clamp(30px,6vw,52px);font-weight:800;margin-bottom:12px}
+  header h1 span{color:var(--laranja)}
+  header p{max-width:620px;margin:0 auto;font-size:clamp(15px,2.4vw,18px);opacity:.92}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin:-40px auto 56px;position:relative}
+  .card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(47,81,48,.12);text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease;border:1px solid rgba(0,0,0,.04)}
+  .card:hover{transform:translateY(-6px);box-shadow:0 18px 44px rgba(47,81,48,.2)}
+  .tag{height:96px;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:800;color:#fff}
+  .c1{background:linear-gradient(135deg,#E07B1F,#c9641a)}
+  .c2{background:linear-gradient(135deg,#2F5130,#3c6b3d)}
+  .c3{background:linear-gradient(135deg,#2a2320,#4a3f38)}
+  .c4{background:linear-gradient(135deg,#F6E8D0,#e9d3a9);color:#2F5130}
+  .c5{background:linear-gradient(135deg,#D94A7B,#b83a66)}
+  .card .body{padding:18px 20px 22px}
+  .card .body h3{font-size:19px;margin-bottom:6px}
+  .card .body p{font-size:14px;color:var(--suave)}
+  .card .body .go{display:inline-block;margin-top:14px;font-size:14px;font-weight:700;color:var(--laranja)}
+  footer{text-align:center;padding:36px 24px 56px;color:var(--suave);font-size:14px}
+  footer a{color:var(--verde);font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Cantina da Bea · Foz do Iguaçu - PR</div>
+  <h1>5 modelos de <span>site</span></h1>
+  <p>Comida saudável, vegetariana e vegana. Abaixo, cinco visuais diferentes do mesmo site — clique para abrir a prévia de cada um.</p>
+</header>
+<div class="wrap">
+  <div class="grid">
+    <a class="card" href="sites/previas/modelo-1.html">
+      <div class="tag c1">1</div>
+      <div class="body"><h3>Clássico claro</h3><p>HTML + Bootstrap, carrossel e seções amplas.</p><span class="go">Ver prévia →</span></div>
+    </a>
+    <a class="card" href="sites/previas/modelo-2.html">
+      <div class="tag c2">2</div>
+      <div class="body"><h3>React moderno</h3><p>React + Tailwind, cardápio em cards.</p><span class="go">Ver prévia →</span></div>
+    </a>
+    <a class="card" href="sites/previas/modelo-3.html">
+      <div class="tag c3">3</div>
+      <div class="body"><h3>Foodie escuro</h3><p>Tema escuro elegante, destaque nas fotos.</p><span class="go">Ver prévia →</span></div>
+    </a>
+    <a class="card" href="sites/previas/modelo-4.html">
+      <div class="tag c4">4</div>
+      <div class="body"><h3>Cartaz claro</h3><p>HTML/CSS original — o modelo publicado no ar.</p><span class="go">Ver prévia →</span></div>
+    </a>
+    <a class="card" href="sites/previas/modelo-5.html">
+      <div class="tag c5">5</div>
+      <div class="body"><h3>Noite verde</h3><p>HTML/CSS original, clima noturno e aconchegante.</p><span class="go">Ver prévia →</span></div>
+    </a>
+  </div>
+</div>
+<footer>
+  Site no ar: <a href="https://cantinadabea.com.br">cantinadabea.com.br</a> · Pedidos pelo WhatsApp e localização no mapa.
+</footer>
+</body>
+</html>
