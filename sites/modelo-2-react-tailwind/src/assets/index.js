@@ -1,0 +1,11 @@
+export { default as hero } from "./hero.jpg";
+export { default as saladas } from "./saladas.jpg";
+export { default as quentes } from "./quentes.jpg";
+export { default as sucos } from "./sucos.jpg";
+export { default as pratos } from "./pratos.jpg";
+export { default as cantinho1 } from "./cantinho1.jpg";
+export { default as cantinho2 } from "./cantinho2.jpg";
+export { default as cantinho3 } from "./cantinho3.jpg";
+export { default as bea } from "./bea.jpg";
+export { default as bea2 } from "./bea2.jpg";
+export { default as cta } from "./cta.jpg";

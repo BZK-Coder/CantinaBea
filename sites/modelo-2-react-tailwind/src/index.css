@@ -1,0 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { scroll-behavior: smooth; }
+body { background: #F6E8D0; color: #3B2A1A; font-family: "Nunito", sans-serif; }

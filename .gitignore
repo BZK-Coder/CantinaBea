@@ -1,0 +1,17 @@
+# Documentos internos de trabalho (não fazem parte da peça pública)
+.codex/
+AGENTS.md
+resumo-cantina-da-bea.md
+google-ads-proposta.md
+google-perfil-e-avaliacoes.md
+.indexnow-key
+
+# Cache do Cloudflare Wrangler (contém ID de conta / e-mail)
+.wrangler/
+**/.wrangler/
+
+# Dependências e artefatos de build
+node_modules/
+**/node_modules/
+.DS_Store
+Thumbs.db

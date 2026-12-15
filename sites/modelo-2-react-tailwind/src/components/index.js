@@ -1,0 +1,9 @@
+export { default as Button } from "./button";
+export { default as Navbar } from "./navbar";
+export { default as Menu } from "./menu";
+export { default as MenuCard } from "./menuCard";
+export { default as Services } from "./services";
+export { default as Offer } from "./offer";
+export { default as About } from "./about";
+export { default as Cta } from "./cta";
+export { default as Footer } from "./footer";
